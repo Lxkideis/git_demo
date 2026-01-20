@@ -10,6 +10,9 @@ class Calculator:
     def add(self, a,b):
         return a+b
     
+    def multiply(self, a, b):
+        return a*b
+    
 if __name__ == "__main__":
     a, b = map(int, input().split())
     print(Calculator.minus(a,b))
